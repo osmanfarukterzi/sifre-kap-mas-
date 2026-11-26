@@ -18,7 +18,7 @@ export const KELIMELER = ["kanguru", "aslan", "kaplan", "fil", "zürafa", "maymu
   "usta", "kalfa", "çırak", "kuaför", "denizci", "kurtarıcı", "komi", "satıcı", "savcı", "noter",
   "sigortacı", "danışman", "kurye", "postacı", "bekçi", "kapıcı", "veteriner", "eczacı", "psikolog", "pedagog",
   "kanat", "şut", "faul", "düdük", "maç", "pist", "snowboard", "taekwondo", "rugby", "cirit",
-  "dağcılık", "paraşüt", "kano", "rafting", "pokeri", "bulmaca", "çarkıfelek", "zar", "yapboz", "bilye",
+  "dağcılık", "paraşüt", "kano", "rafting", "poker", "bulmaca", "çarkıfelek", "zar", "yapboz", "bilye",
   "saklambaç", "körebe", "uçurtma", "yebegen", "tahterevalli", "lunapark", "atlıkarınca", "şenlik", "sahil", "şezlong",
   "kürek", "mercan", "bakır", "demir", "çelik", "kurşun", "cıva", "kalay", "nikel", "yakut",
   "zümrüt", "safir", "opal", "kehribar", "mermer", "granit", "kireçtaşı", "kil", "tuğla", "kiremit",
